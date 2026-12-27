@@ -1,0 +1,1 @@
+Upload index.html and preview-red.png to the deployed project root. If using a different domain, replace the absolute URLs in index.html. This is a preview landing page, not a video generator.
